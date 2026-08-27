@@ -15,4 +15,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Usable TypeScript shared types package (`packages/types`) consumed by frontend.
 - Automated GitHub Actions CI workflow (`ci.yml`) enforcing Python 3.12 pytest and Node `npm ci` frontend build verification.
 - Documentation suite including system architecture specification (`docs/architecture/README.md`) and initial ADR (`docs/decisions/001-project-architecture.md`).
-- Developer governance directives (`CONTRIBUTING.md`, `CODEOWNERS`, Issue & PR templates).
+- Developer governance directives (`CONTRIBUTING.md`, `CODEOWNERS`, `docs/TEAM_WORKFLOW.md`, Issue & PR templates).
