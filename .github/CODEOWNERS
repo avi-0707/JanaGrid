@@ -1,0 +1,12 @@
+# JanaGrid Code Ownership Definition
+
+# Global Repository Maintainers
+*                   @janagrid-team-lead
+
+# Subsystem Ownership
+/apps/web/          @frontend-person
+/apps/api/          @backend-person
+/packages/types/    @frontend-person @backend-person
+/services/          @ai-person
+/docs/              @janagrid-team-lead
+/.github/           @janagrid-team-lead
