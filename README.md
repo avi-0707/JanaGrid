@@ -1,5 +1,10 @@
 # JanaGrid — AI Infrastructure Intelligence Network
 
+<p>
+  <img src="https://img.shields.io/badge/OBSIDIAN_SIGNAL-111315?style=for-the-badge&labelColor=111315" alt="Obsidian Signal"/>
+  <img src="https://img.shields.io/badge/ACCENT-D7FF64?style=for-the-badge&labelColor=111315" alt="Accent"/>
+</p>
+
 > **Turn millions of fragmented citizen requests into evidence-backed infrastructure priorities.**
 
 [![Phase 0 — Foundation](https://img.shields.io/badge/Status-Phase%200%20Foundation-blue.svg)](#current-status)
