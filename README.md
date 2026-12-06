@@ -1,14 +1,14 @@
 # JanaGrid — AI Infrastructure Intelligence Network
 
 <p>
-  <img src="https://img.shields.io/badge/OBSIDIAN_SIGNAL-111315?style=for-the-badge&labelColor=111315" alt="Obsidian Signal"/>
-  <img src="https://img.shields.io/badge/ACCENT-D7FF64?style=for-the-badge&labelColor=111315" alt="Accent"/>
+  <img src="https://img.shields.io/badge/OBSIDIAN_SIGNAL-101010?style=for-the-badge&labelColor=101010" alt="Obsidian Signal"/>
+  <img src="https://img.shields.io/badge/ACCENT-E5E5E5?style=for-the-badge&labelColor=101010" alt="Accent"/>
 </p>
 
 > **Turn millions of fragmented citizen requests into evidence-backed infrastructure priorities.**
 
 [![Phase 0 — Foundation](https://img.shields.io/badge/Status-Phase%200%20Foundation-blue.svg)](#current-status)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-737373.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-blue.svg)](.python-version)
 
 **Track 1 — AI for Digital Public Infrastructure & Governance (BRICS Innovation Theme)**
